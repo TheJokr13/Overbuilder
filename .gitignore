@@ -46,6 +46,18 @@
 SourceArt/**/*.png
 SourceArt/**/*.tga
 
+# Raw DCC / download source files (keep them out of Content/ and out of git)
+SourceArt/**/*.glb
+SourceArt/**/*.gltf
+SourceArt/**/*.fbx
+SourceArt/**/*.blend
+SourceArt/**/*.blend1
+Content/**/*.glb
+Content/**/*.gltf
+Content/**/*.fbx
+Content/**/*.blend
+Content/**/*.blend1
+
 # Binary Files
 Binaries/*
 Plugins/**/Binaries/*

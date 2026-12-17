@@ -1,0 +1,602 @@
+{
+ "City_Grass": {
+  "color": [
+   0.11444,
+   0.25415,
+   0.04817
+  ],
+  "rough": 0.95,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Asphalt": {
+  "color": [
+   0.04231,
+   0.04519,
+   0.05127
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Sidewalk": {
+  "color": [
+   0.47353,
+   0.4452,
+   0.39157
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Curb": {
+  "color": [
+   0.2705,
+   0.25818,
+   0.23455
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Paint": {
+  "color": [
+   0.87137,
+   0.86316,
+   0.81485
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Glass": {
+  "color": [
+   0.02315,
+   0.03689,
+   0.05781
+  ],
+  "rough": 0.08,
+  "metal": 0.5,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_GlassLit": {
+  "color": [
+   1.0,
+   0.76052,
+   0.39157
+  ],
+  "rough": 0.3,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.64448,
+   0.25415
+  ],
+  "strength": 3.0
+ },
+ "City_Trim": {
+  "color": [
+   0.90466,
+   0.87962,
+   0.82279
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Roof": {
+  "color": [
+   0.06848,
+   0.07036,
+   0.08022
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_TowerGlass": {
+  "color": [
+   0.20864,
+   0.36625,
+   0.55201
+  ],
+  "rough": 0.1,
+  "metal": 0.7,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_TowerFrame": {
+  "color": [
+   0.67244,
+   0.69387,
+   0.73046
+  ],
+  "rough": 0.4,
+  "metal": 0.6,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Leaves": {
+  "color": [
+   0.07819,
+   0.26225,
+   0.04231
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Trunk": {
+  "color": [
+   0.10462,
+   0.04667,
+   0.02315
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_LampPost": {
+  "color": [
+   0.02416,
+   0.02732,
+   0.0331
+  ],
+  "rough": 0.5,
+  "metal": 0.6,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_LampGlow": {
+  "color": [
+   1.0,
+   0.87962,
+   0.62396
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.76052,
+   0.36625
+  ],
+  "strength": 8.0
+ },
+ "City_Barrier": {
+  "color": [
+   0.87137,
+   0.19462,
+   0.01033
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_BarrierWhite": {
+  "color": [
+   0.9131,
+   0.89627,
+   0.85499
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Tyre": {
+  "color": [
+   0.01096,
+   0.01096,
+   0.01229
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_AwningRed": {
+  "color": [
+   0.57758,
+   0.05448,
+   0.04231
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_AwningGreen": {
+  "color": [
+   0.02843,
+   0.20508,
+   0.10462
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_AwningBlue": {
+  "color": [
+   0.02843,
+   0.11193,
+   0.32314
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_AwningYellow": {
+  "color": [
+   0.7454,
+   0.39676,
+   0.02315
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall0": {
+  "color": [
+   0.69387,
+   0.57112,
+   0.38643
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall1": {
+  "color": [
+   0.58408,
+   0.16513,
+   0.07421
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall2": {
+  "color": [
+   0.78354,
+   0.72306,
+   0.63076
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall3": {
+  "color": [
+   0.33716,
+   0.45641,
+   0.56471
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall4": {
+  "color": [
+   0.48515,
+   0.3564,
+   0.23074
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall5": {
+  "color": [
+   0.77582,
+   0.45079,
+   0.32778
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall6": {
+  "color": [
+   0.27468,
+   0.39157,
+   0.27468
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Wall7": {
+  "color": [
+   0.62396,
+   0.59062,
+   0.52712
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Car0": {
+  "color": [
+   0.52712,
+   0.04092,
+   0.02416
+  ],
+  "rough": 0.35,
+  "metal": 0.4,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Car1": {
+  "color": [
+   0.02732,
+   0.15896,
+   0.46208
+  ],
+  "rough": 0.35,
+  "metal": 0.4,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Car2": {
+  "color": [
+   0.88792,
+   0.88792,
+   0.87137
+  ],
+  "rough": 0.35,
+  "metal": 0.4,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Car3": {
+  "color": [
+   0.02519,
+   0.02519,
+   0.02956
+  ],
+  "rough": 0.35,
+  "metal": 0.4,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Car4": {
+  "color": [
+   0.7913,
+   0.4452,
+   0.02217
+  ],
+  "rough": 0.35,
+  "metal": 0.4,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_PaintYellow": {
+  "color": [
+   0.88792,
+   0.53948,
+   0.02956
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Hydrant": {
+  "color": [
+   0.57758,
+   0.02956,
+   0.02315
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_SignGreen": {
+  "color": [
+   0.0137,
+   0.14703,
+   0.05951
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_Mailbox": {
+  "color": [
+   0.02315,
+   0.07819,
+   0.32314
+  ],
+  "rough": 0.5,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "City_ShelterGlass": {
+  "color": [
+   0.3467,
+   0.54572,
+   0.67244
+  ],
+  "rough": 0.1,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ }
+}

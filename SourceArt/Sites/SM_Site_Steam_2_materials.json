@@ -1,0 +1,332 @@
+{
+ "Steam_Cobble": {
+  "color": [
+   0.06848,
+   0.05781,
+   0.04817
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Paving": {
+  "color": [
+   0.15593,
+   0.13287,
+   0.10702
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Curb": {
+  "color": [
+   0.04519,
+   0.0382,
+   0.0331
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Brick": {
+  "color": [
+   0.25818,
+   0.04971,
+   0.02519
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_BrickDark": {
+  "color": [
+   0.11193,
+   0.02315,
+   0.0137
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_BrickSoot": {
+  "color": [
+   0.06848,
+   0.02315,
+   0.016
+  ],
+  "rough": 0.95,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Slate": {
+  "color": [
+   0.04231,
+   0.04667,
+   0.05781
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Iron": {
+  "color": [
+   0.02624,
+   0.02843,
+   0.0331
+  ],
+  "rough": 0.5,
+  "metal": 0.7,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Copper": {
+  "color": [
+   0.47932,
+   0.16827,
+   0.02519
+  ],
+  "rough": 0.35,
+  "metal": 0.9,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Verdigris": {
+  "color": [
+   0.07819,
+   0.27468,
+   0.20864
+  ],
+  "rough": 0.6,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Brass": {
+  "color": [
+   0.58408,
+   0.3564,
+   0.06848
+  ],
+  "rough": 0.3,
+  "metal": 0.9,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_WindowGlow": {
+  "color": [
+   1.0,
+   0.43415,
+   0.08438
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.32314,
+   0.04519
+  ],
+  "strength": 6.0
+ },
+ "Steam_RoofGlass": {
+  "color": [
+   1.0,
+   0.62396,
+   0.25415
+  ],
+  "rough": 0.3,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.45079,
+   0.10224
+  ],
+  "strength": 3.0
+ },
+ "Steam_Sleeper": {
+  "color": [
+   0.06848,
+   0.0356,
+   0.01764
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Rail": {
+  "color": [
+   0.25415,
+   0.26636,
+   0.28744
+  ],
+  "rough": 0.3,
+  "metal": 1.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Canvas": {
+  "color": [
+   0.58408,
+   0.45641,
+   0.26225
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Leather": {
+  "color": [
+   0.14703,
+   0.06848,
+   0.02416
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_ClockFace": {
+  "color": [
+   0.89627,
+   0.7991,
+   0.58408
+  ],
+  "rough": 0.5,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.7991,
+   0.43415
+  ],
+  "strength": 2.5
+ },
+ "Steam_GasLamp": {
+  "color": [
+   1.0,
+   0.65837,
+   0.25415
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.46208,
+   0.07421
+  ],
+  "strength": 10.0
+ },
+ "Steam_Hazard": {
+  "color": [
+   0.7454,
+   0.35153,
+   0.01444
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Barrel": {
+  "color": [
+   0.14703,
+   0.06848,
+   0.02416
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Steam_Wire": {
+  "color": [
+   0.01161,
+   0.01033,
+   0.00913
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ }
+}

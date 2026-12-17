@@ -1,0 +1,407 @@
+{
+ "Cyber_WetAsphalt": {
+  "color": [
+   0.00605,
+   0.00651,
+   0.00913
+  ],
+  "rough": 0.12,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Pavement": {
+  "color": [
+   0.01764,
+   0.0185,
+   0.02732
+  ],
+  "rough": 0.3,
+  "metal": 0.2,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Curb": {
+  "color": [
+   0.04231,
+   0.04374,
+   0.05951
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Tower0": {
+  "color": [
+   0.01096,
+   0.01229,
+   0.01938
+  ],
+  "rough": 0.35,
+  "metal": 0.5,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Tower1": {
+  "color": [
+   0.01681,
+   0.01938,
+   0.04231
+  ],
+  "rough": 0.35,
+  "metal": 0.5,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Tower2": {
+  "color": [
+   0.02315,
+   0.016,
+   0.0331
+  ],
+  "rough": 0.35,
+  "metal": 0.5,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Tower3": {
+  "color": [
+   0.00802,
+   0.01033,
+   0.016
+  ],
+  "rough": 0.35,
+  "metal": 0.5,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Concrete": {
+  "color": [
+   0.04374,
+   0.04817,
+   0.0648
+  ],
+  "rough": 0.7,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Metal": {
+  "color": [
+   0.06848,
+   0.07819,
+   0.10702
+  ],
+  "rough": 0.35,
+  "metal": 0.8,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Dark": {
+  "color": [
+   0.00402,
+   0.00439,
+   0.00605
+  ],
+  "rough": 0.5,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_Neon_cyan": {
+  "color": [
+   0.03955,
+   0.80695,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.03955,
+   0.80695,
+   1.0
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Neon_magenta": {
+  "color": [
+   1.0,
+   0.02843,
+   0.45641
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.02843,
+   0.45641
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Neon_amber": {
+  "color": [
+   1.0,
+   0.45079,
+   0.05127
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.45079,
+   0.05127
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Neon_white": {
+  "color": [
+   0.68669,
+   0.80695,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.68669,
+   0.80695,
+   1.0
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Neon_violet": {
+  "color": [
+   0.32314,
+   0.10702,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.32314,
+   0.10702,
+   1.0
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Neon_green": {
+  "color": [
+   0.04667,
+   1.0,
+   0.32314
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.04667,
+   1.0,
+   0.32314
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Neon_red": {
+  "color": [
+   1.0,
+   0.04374,
+   0.04374
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.04374,
+   0.04374
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Win_cyan": {
+  "color": [
+   0.03955,
+   0.80695,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.03955,
+   0.80695,
+   1.0
+  ],
+  "strength": 3.0
+ },
+ "Cyber_Win_white": {
+  "color": [
+   0.68669,
+   0.80695,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.68669,
+   0.80695,
+   1.0
+  ],
+  "strength": 3.0
+ },
+ "Cyber_Win_violet": {
+  "color": [
+   0.32314,
+   0.10702,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.32314,
+   0.10702,
+   1.0
+  ],
+  "strength": 3.0
+ },
+ "Cyber_Win_amber": {
+  "color": [
+   1.0,
+   0.45079,
+   0.05127
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.45079,
+   0.05127
+  ],
+  "strength": 3.0
+ },
+ "Cyber_Win_magenta": {
+  "color": [
+   1.0,
+   0.02843,
+   0.45641
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.02843,
+   0.45641
+  ],
+  "strength": 3.0
+ },
+ "Cyber_Train": {
+  "color": [
+   0.68669,
+   0.72306,
+   0.7913
+  ],
+  "rough": 0.25,
+  "metal": 0.6,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Cyber_NeonCyan": {
+  "color": [
+   0.03955,
+   0.88792,
+   1.0
+  ],
+  "rough": 0.3,
+  "metal": 0.0,
+  "emit": [
+   0.01444,
+   0.80695,
+   1.0
+  ],
+  "strength": 14.0
+ },
+ "Cyber_NeonPink": {
+  "color": [
+   1.0,
+   0.04971,
+   0.64448
+  ],
+  "rough": 0.3,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.02416,
+   0.57758
+  ],
+  "strength": 14.0
+ },
+ "Cyber_NeonAmber": {
+  "color": [
+   1.0,
+   0.45641,
+   0.04231
+  ],
+  "rough": 0.3,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.32314,
+   0.01444
+  ],
+  "strength": 12.0
+ },
+ "Cyber_Screen": {
+  "color": [
+   0.14413,
+   0.10702,
+   1.0
+  ],
+  "rough": 0.2,
+  "metal": 0.0,
+  "emit": [
+   0.10462,
+   0.07421,
+   1.0
+  ],
+  "strength": 8.0
+ }
+}

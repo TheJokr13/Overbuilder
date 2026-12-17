@@ -1,0 +1,572 @@
+{
+ "Forest_Grass": {
+  "color": [
+   0.10224,
+   0.25415,
+   0.0382
+  ],
+  "rough": 0.95,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_GrassDark": {
+  "color": [
+   0.06848,
+   0.18447,
+   0.02624
+  ],
+  "rough": 0.95,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Dirt": {
+  "color": [
+   0.25415,
+   0.14413,
+   0.05951
+  ],
+  "rough": 0.95,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Pine": {
+  "color": [
+   0.02732,
+   0.10224,
+   0.03689
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Pine2": {
+  "color": [
+   0.04231,
+   0.14703,
+   0.04519
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_LeafAmber": {
+  "color": [
+   0.63076,
+   0.25415,
+   0.02732
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_LeafRust": {
+  "color": [
+   0.46208,
+   0.0865,
+   0.02315
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_LeafGold": {
+  "color": [
+   0.7454,
+   0.4452,
+   0.04231
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Trunk": {
+  "color": [
+   0.10224,
+   0.04667,
+   0.02122
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Rock": {
+  "color": [
+   0.25415,
+   0.25415,
+   0.2384
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Stone": {
+  "color": [
+   0.32778,
+   0.30054,
+   0.25415
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Plaster": {
+  "color": [
+   0.86316,
+   0.77582,
+   0.60383
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Timber": {
+  "color": [
+   0.10224,
+   0.04231,
+   0.01764
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_RoofRed": {
+  "color": [
+   0.46778,
+   0.06125,
+   0.04231
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_RoofTeal": {
+  "color": [
+   0.02843,
+   0.21223,
+   0.2384
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_RoofPlum": {
+  "color": [
+   0.14413,
+   0.07819,
+   0.35153
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_WindowLit": {
+  "color": [
+   1.0,
+   0.65837,
+   0.25415
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.55201,
+   0.14703
+  ],
+  "strength": 6.0
+ },
+ "Forest_Door": {
+  "color": [
+   0.19462,
+   0.06848,
+   0.02315
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_MushCap": {
+  "color": [
+   0.57758,
+   0.0382,
+   0.02624
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_MushDots": {
+  "color": [
+   0.89627,
+   0.86316,
+   0.76815
+  ],
+  "rough": 0.7,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_MushStem": {
+  "color": [
+   0.86316,
+   0.7913,
+   0.64448
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Fence": {
+  "color": [
+   0.19462,
+   0.09084,
+   0.03689
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Lantern": {
+  "color": [
+   1.0,
+   0.64448,
+   0.19462
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.46208,
+   0.07421
+  ],
+  "strength": 10.0
+ },
+ "Forest_Iron": {
+  "color": [
+   0.02416,
+   0.02029,
+   0.01764
+  ],
+  "rough": 0.6,
+  "metal": 0.5,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Hill": {
+  "color": [
+   0.04971,
+   0.14413,
+   0.0356
+  ],
+  "rough": 0.95,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Mountain": {
+  "color": [
+   0.14996,
+   0.19462,
+   0.26225
+  ],
+  "rough": 0.95,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Snow": {
+  "color": [
+   0.87962,
+   0.90466,
+   0.93011
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_FlowerY": {
+  "color": [
+   0.89627,
+   0.65141,
+   0.06848
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_FlowerW": {
+  "color": [
+   0.92158,
+   0.87962,
+   0.82279
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_FlowerP": {
+  "color": [
+   0.57758,
+   0.15896,
+   0.52712
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Sail": {
+  "color": [
+   0.86316,
+   0.76052,
+   0.55201
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Cobble": {
+  "color": [
+   0.20508,
+   0.17465,
+   0.13843
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_CobbleDark": {
+  "color": [
+   0.11444,
+   0.09531,
+   0.07421
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_AwningRed": {
+  "color": [
+   0.46778,
+   0.06125,
+   0.04231
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_AwningGreen": {
+  "color": [
+   0.04971,
+   0.21223,
+   0.06848
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Apple": {
+  "color": [
+   0.57758,
+   0.0382,
+   0.02624
+  ],
+  "rough": 0.7,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Pumpkin": {
+  "color": [
+   0.7454,
+   0.22697,
+   0.02315
+  ],
+  "rough": 0.7,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Forest_Cabbage": {
+  "color": [
+   0.21223,
+   0.42327,
+   0.06848
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ }
+}

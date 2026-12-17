@@ -1,0 +1,542 @@
+{
+ "Mirage_Cobble": {
+  "color": [
+   0.04971,
+   0.03071,
+   0.08438
+  ],
+  "rough": 0.7,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Plaza": {
+  "color": [
+   0.20508,
+   0.14996,
+   0.33245
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Curb": {
+  "color": [
+   0.32314,
+   0.27468,
+   0.43415
+  ],
+  "rough": 0.7,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Facade0": {
+  "color": [
+   0.8388,
+   0.73791,
+   0.55201
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Facade1": {
+  "color": [
+   0.81485,
+   0.65141,
+   0.43415
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Facade2": {
+  "color": [
+   0.87962,
+   0.7913,
+   0.67244
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Facade3": {
+  "color": [
+   0.76815,
+   0.58408,
+   0.52712
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Facade4": {
+  "color": [
+   0.69387,
+   0.63076,
+   0.80695
+  ],
+  "rough": 0.85,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Cornice": {
+  "color": [
+   1.0,
+   0.92158,
+   0.7913
+  ],
+  "rough": 0.7,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Roof0": {
+  "color": [
+   0.02843,
+   0.27468,
+   0.22697
+  ],
+  "rough": 0.5,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Roof1": {
+  "color": [
+   0.47932,
+   0.03434,
+   0.02519
+  ],
+  "rough": 0.5,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Roof2": {
+  "color": [
+   0.14996,
+   0.04971,
+   0.35153
+  ],
+  "rough": 0.5,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Roof3": {
+  "color": [
+   0.02843,
+   0.11444,
+   0.34191
+  ],
+  "rough": 0.5,
+  "metal": 0.3,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Gold": {
+  "color": [
+   0.65837,
+   0.35153,
+   0.00857
+  ],
+  "rough": 0.3,
+  "metal": 0.9,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Copper": {
+  "color": [
+   0.47932,
+   0.16827,
+   0.02519
+  ],
+  "rough": 0.35,
+  "metal": 0.9,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_WindowLit": {
+  "color": [
+   1.0,
+   0.64448,
+   0.25415
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.52712,
+   0.14413
+  ],
+  "strength": 5.0
+ },
+ "Mirage_Bulb": {
+  "color": [
+   1.0,
+   0.7454,
+   0.35153
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.64448,
+   0.19462
+  ],
+  "strength": 16.0
+ },
+ "Mirage_Wire": {
+  "color": [
+   0.01161,
+   0.00913,
+   0.01764
+  ],
+  "rough": 0.6,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Neon_pink": {
+  "color": [
+   1.0,
+   0.07819,
+   0.47932
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.07819,
+   0.47932
+  ],
+  "strength": 12.0
+ },
+ "Mirage_Neon_cyan": {
+  "color": [
+   0.07819,
+   0.87137,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.07819,
+   0.87137,
+   1.0
+  ],
+  "strength": 12.0
+ },
+ "Mirage_Neon_gold": {
+  "color": [
+   1.0,
+   0.60383,
+   0.0331
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.60383,
+   0.0331
+  ],
+  "strength": 12.0
+ },
+ "Mirage_Neon_violet": {
+  "color": [
+   0.43415,
+   0.14996,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.43415,
+   0.14996,
+   1.0
+  ],
+  "strength": 12.0
+ },
+ "Mirage_Neon_green": {
+  "color": [
+   0.10946,
+   1.0,
+   0.32314
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0.10946,
+   1.0,
+   0.32314
+  ],
+  "strength": 12.0
+ },
+ "Mirage_Neon_red": {
+  "color": [
+   1.0,
+   0.06848,
+   0.06848
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   1.0,
+   0.06848,
+   0.06848
+  ],
+  "strength": 12.0
+ },
+ "Mirage_TentRed": {
+  "color": [
+   0.68669,
+   0.03434,
+   0.02519
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_TentCream": {
+  "color": [
+   0.92158,
+   0.86316,
+   0.7454
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_TentTeal": {
+  "color": [
+   0.02843,
+   0.27468,
+   0.22697
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Water": {
+  "color": [
+   0.21223,
+   0.68669,
+   1.0
+  ],
+  "rough": 0.1,
+  "metal": 0.0,
+  "emit": [
+   0.10224,
+   0.57758,
+   1.0
+  ],
+  "strength": 4.0
+ },
+ "Mirage_Stone": {
+  "color": [
+   0.58408,
+   0.521,
+   0.68669
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Iron": {
+  "color": [
+   0.01764,
+   0.01444,
+   0.02519
+  ],
+  "rough": 0.5,
+  "metal": 0.6,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Palm": {
+  "color": [
+   0.02843,
+   0.25415,
+   0.08438
+  ],
+  "rough": 0.8,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_PalmBark": {
+  "color": [
+   0.19462,
+   0.10224,
+   0.04231
+  ],
+  "rough": 0.9,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Balloon0": {
+  "color": [
+   1.0,
+   0.07819,
+   0.15293
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Balloon1": {
+  "color": [
+   1.0,
+   0.64448,
+   0.04971
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Balloon2": {
+  "color": [
+   0.04971,
+   0.55834,
+   1.0
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ },
+ "Mirage_Balloon3": {
+  "color": [
+   0.20156,
+   1.0,
+   0.14703
+  ],
+  "rough": 0.4,
+  "metal": 0.0,
+  "emit": [
+   0,
+   0,
+   0
+  ],
+  "strength": 0.0
+ }
+}
